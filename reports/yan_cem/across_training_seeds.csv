@@ -1,0 +1,4 @@
+split,variant,seeds,avg_return,sd_return_between_seeds,avg_success,avg_success_by_150,sd_by_150_between_seeds,min_run_wall_minutes,max_run_wall_minutes
+validation,A,3,1390.70809,268.365871,1,0.98,0.0346410162,9.3059539,10.8931288
+validation,B,3,1386.04889,264.210413,0.993333333,0.973333333,0.0305505046,6.96818054,10.8934778
+validation,C,3,1471.79854,64.7102262,0.993333333,0.993333333,0.0115470054,6.36034939,10.1743881

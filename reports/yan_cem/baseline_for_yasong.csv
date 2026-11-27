@@ -1,0 +1,4 @@
+policy,split,tasks,mean_return,successes,median_first_success_step_among_successes,successes_by_step_150
+HW3 Waypoint,validation,50,1080.97,50,124.0,47
+HW3 Linear,validation,50,949.31,43,119.0,43
+Random,validation,50,114.32,0,,0

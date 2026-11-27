@@ -1,0 +1,10 @@
+split,seed,contrast,tasks,paired_return_gain,episode_paired_se,success_gain_pp,by_150_gain_pp
+validation,5461,B-A,50,0,0,0,0
+validation,5461,C-B,50,450.912036,15.610524,0,6
+validation,5461,C-A,50,450.912036,15.610524,0,6
+validation,5462,B-A,50,-13.9776188,18.1654523,-2,-2
+validation,5462,C-B,50,-59.4913626,29.5575012,0,0
+validation,5462,C-A,50,-73.4689813,20.9896275,-2,-2
+validation,5463,B-A,50,0,0,0,0
+validation,5463,C-B,50,-134.171705,12.4324946,0,0
+validation,5463,C-A,50,-134.171705,12.4324946,0,0

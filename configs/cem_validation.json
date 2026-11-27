@@ -1,0 +1,7 @@
+{
+  "algorithm": "cem",
+  "description": "Single CEM start with independent validation selection; isolates selection from restarts",
+  "env": {"id": "Meta-World/MT1", "name": "door-open-v3", "horizon": 200, "terminate_on_success": false},
+  "splits": {"train_seeds": [546], "validation_seeds": [1546], "test_seeds": [2546, 2547, 2548, 2549]},
+  "training": {"seed": 5461, "restarts": 1, "iterations": 30, "population": 48, "elites": 10, "episodes_per_candidate": 4, "monitor_episodes": 10, "monitor_split": "validation", "selection": "validation_best"}
+}

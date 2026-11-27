@@ -1,0 +1,68 @@
+{
+  "split": "validation",
+  "policies": {
+    "HW3 Waypoint": {
+      "episodes": 50,
+      "mean_return": 1080.9677780691886,
+      "episode_sd": 75.91209749190676,
+      "episode_se": 10.735591782124315,
+      "successes": 50,
+      "success_rate": 1.0,
+      "success_wilson_95": [
+        0.9286524008666414,
+        1.0
+      ],
+      "median_first_success_conditional_on_success": 124.0,
+      "success_by_100": 0.0,
+      "success_by_150": 0.94,
+      "evaluation_steps": 10000
+    },
+    "HW3 Linear": {
+      "episodes": 50,
+      "mean_return": 949.3083211125592,
+      "episode_sd": 228.15205219690583,
+      "episode_se": 32.26557265001185,
+      "successes": 43,
+      "success_rate": 0.86,
+      "success_wilson_95": [
+        0.7381380628941446,
+        0.9304916657298371
+      ],
+      "median_first_success_conditional_on_success": 119.0,
+      "success_by_100": 0.06,
+      "success_by_150": 0.86,
+      "evaluation_steps": 10000
+    },
+    "Random": {
+      "episodes": 50,
+      "mean_return": 114.3158019322567,
+      "episode_sd": 28.75916499711975,
+      "episode_se": 4.067160118145234,
+      "successes": 0,
+      "success_rate": 0.0,
+      "success_wilson_95": [
+        6.938893903907228e-18,
+        0.07134759913335872
+      ],
+      "median_first_success_conditional_on_success": null,
+      "success_by_100": 0.0,
+      "success_by_150": 0.0,
+      "evaluation_steps": 10000
+    }
+  },
+  "paired_comparisons": [
+    {
+      "contrast": "HW3 Linear minus HW3 Waypoint",
+      "n_tasks": 50,
+      "mean_return_difference": -131.65945695662927,
+      "paired_se": 35.790699968371804
+    },
+    {
+      "contrast": "Random minus HW3 Waypoint",
+      "n_tasks": 50,
+      "mean_return_difference": -966.6519761369319,
+      "paired_se": 11.473526473629752
+    }
+  ],
+  "uncertainty_scope": "Episode uncertainty conditional on each fixed checkpoint; not training-seed uncertainty."
+}

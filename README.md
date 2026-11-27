@@ -13,3 +13,19 @@ Our STAT 546 project builds on the HW3 waypoint controller for `door-open-v3`. O
 ## Evaluation
 
 Yan and Junhyung will freeze their policies before evaluating them on the same 200 held-out tasks. They will jointly report mean cumulative return, success rate, the fraction of episodes that succeed by step 150, and variability across training seeds. Each will present the results for their own method.
+
+## Where to start
+
+| Team member | Start here |
+| --- | --- |
+| Junhyung | [Run direct and residual SAC](docs/junhyung-sac.md). Includes the frozen base controller, GPU pilot commands, evaluation protocol, and files to give Yan. |
+| Yasong | [Build the two opening slides](docs/yasong-opening-slides.md). Includes a ready-to-use robot image, the baseline numbers, captions, and a two-minute speaking outline. |
+| Yan | [CEM validation results and figures](reports/yan_cem/results.md) · [Experiment and reproduction instructions](reports/yan_cem/protocol.md) · [Presentation notes](reports/yan_cem/yan_talk.md) |
+
+## What the CEM experiments found
+
+All nine CEM runs are complete. Each trained controller faced the same 50 validation positions. At the original HW3 seed, three shorter searches reduced the median time to open the door from 124 steps to 69, with 50 successes in both cases. Across all three seeds, the shorter searches earned the highest average return, but improved on the original method for only one seed. The shared 200-position final evaluation is pending the SAC policy freeze. [Per-seed results](reports/yan_cem/main_results.csv)
+
+![Mean return and the fraction of doors opened by step 150 for each training seed on validation](reports/yan_cem/02_paired_outcomes.png)
+
+The repository includes the [training code](src/stat546_rl/train_cem.py), [SAC trainer](src/stat546_rl/train_sac.py), [nine CEM runs and policy weights](runs/yan_cem), [frozen HW3 waypoint policy](artifacts/baselines/hw3/waypoint), and [shared evaluator](src/stat546_rl/evaluate.py).

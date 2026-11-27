@@ -1,0 +1,4 @@
+*.json text eol=lf
+*.csv -text whitespace=trailing-space,cr-at-eol
+*.npz binary
+*.png binary

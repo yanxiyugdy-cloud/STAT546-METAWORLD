@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "env": {"id": "Meta-World/MT1", "name": "door-open-v3", "horizon": 200, "terminate_on_success": false},
+  "splits": {"train_seeds": [546], "validation_seeds": [1546], "test_seeds": [2546, 2547, 2548, 2549]},
+  "evaluation": {"random_action_seed": 2027}
+}

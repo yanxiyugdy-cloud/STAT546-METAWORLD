@@ -1,0 +1,55 @@
+{
+  "frozen_utc": "2026-11-18T04:29:32.402306+00:00",
+  "inputs": {
+    "config_sha256": "d0e6b169e20d65357c1697a22eccf0b316fe395d7ef30c2087b44dec9c954db4",
+    "policies": {
+      "A-5461": {
+        "directory": "runs/yan_cem/original_5461/policy",
+        "manifest_sha256": "9618d6b0b47afae21dee096bf6dc9a2b84bd51350a1d1fa90585bddee62f751a"
+      },
+      "A-5462": {
+        "directory": "runs/yan_cem/original_5462/policy",
+        "manifest_sha256": "a35a4dc558ec908fbcdbb285fb6e651f772402ceecee6458cee43c0f30729016"
+      },
+      "A-5463": {
+        "directory": "runs/yan_cem/original_5463/policy",
+        "manifest_sha256": "d0eef716c504e2ab574cebf0bdc052f5006aba2dd090f3b6985a3af212a2592a"
+      },
+      "B-5461": {
+        "directory": "runs/yan_cem/validation_5461/policy",
+        "manifest_sha256": "b4d53e48885124c52720d531c99815bc8928cd55cc380e9b28b9aab04aead4a5"
+      },
+      "B-5462": {
+        "directory": "runs/yan_cem/validation_5462/policy",
+        "manifest_sha256": "b9c577c75f2df8bce44b3048684fa7ad002af4a3d0934e914be97998a4d33025"
+      },
+      "B-5463": {
+        "directory": "runs/yan_cem/validation_5463/policy",
+        "manifest_sha256": "b2bc7b37f92da88ce78ff714af9775ce30d81d0c3ffc57840c84b432cc78cd60"
+      },
+      "C-5461": {
+        "directory": "runs/yan_cem/multistart_5461/policy",
+        "manifest_sha256": "cce0a2644465c49798179b0d186d0550378b42f7bd6fccff0d49efaf197b9668"
+      },
+      "C-5462": {
+        "directory": "runs/yan_cem/multistart_5462/policy",
+        "manifest_sha256": "323c5e80e71ebc4964ad6c5501a995619a2d07196f3cc24288b9b3020c52101e"
+      },
+      "C-5463": {
+        "directory": "runs/yan_cem/multistart_5463/policy",
+        "manifest_sha256": "5313f3b0591fdbb0d1b95800870ba1d88b0a5beaa10634cb45d23474ecf8ab95"
+      },
+      "HW3": {
+        "directory": "artifacts/baselines/hw3/waypoint",
+        "manifest_sha256": "b9a4a5b10d913aa75778cbee59e9135e12d2cc19c07b8ddf0262271053135a11"
+      }
+    },
+    "protocol_sha256": "ea816adc5c30080a65f764289e888a2520351725b12020d929f9750f117111b5"
+  },
+  "publication": {
+    "hw3_manifest_sha256_at_freeze": "23268ecc1ae2fc1be2fd41443ff938ccc790dbaeddc0a8063f1ade1c767d0ef3",
+    "hw3_policy_npz_sha256": "c31ede275465a81bde5ccf65b04e6f2bccd1bfacf3b5eca2dbba3a672efcbc29",
+    "note": "For publication, the machine-specific source_root field was removed from the HW3 reference metadata and its validation summary. All original policy weights, the nine CEM manifests, evaluation configuration and task IDs are identical to the pre-validation freeze."
+  },
+  "scope": "Frozen HW3 waypoint plus every A/B/C checkpoint. No seed selection."
+}

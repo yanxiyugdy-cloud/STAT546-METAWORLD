@@ -1,0 +1,80 @@
+{
+  "algorithm": "cem",
+  "description": "Three CEM restarts sharing the HW3 candidate budget; select by independent validation mean return",
+  "env": {
+    "horizon": 200,
+    "id": "Meta-World/MT1",
+    "name": "door-open-v3",
+    "terminate_on_success": false
+  },
+  "splits": {
+    "test_seeds": [
+      2546,
+      2547,
+      2548,
+      2549
+    ],
+    "train_seeds": [
+      546
+    ],
+    "validation_seeds": [
+      1546
+    ]
+  },
+  "training": {
+    "elites": 10,
+    "episodes_per_candidate": 4,
+    "extra_variance": [
+      0.0004,
+      0.0004,
+      0.0004,
+      0.0004,
+      0.0004,
+      0.0004,
+      0.0004,
+      0.0004,
+      0.0004,
+      0.0001,
+      0.0001,
+      0.010000000000000002,
+      0.010000000000000002
+    ],
+    "initial_mean": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.1,
+      0.1,
+      2.302585092994046,
+      0.0
+    ],
+    "initial_sigma": [
+      0.15,
+      0.15,
+      0.15,
+      0.15,
+      0.15,
+      0.15,
+      0.15,
+      0.15,
+      0.15,
+      0.05,
+      0.05,
+      1.0,
+      0.5
+    ],
+    "iterations": 10,
+    "monitor_episodes": 10,
+    "monitor_split": "validation",
+    "population": 48,
+    "restarts": 3,
+    "seed": 5461,
+    "selection": "validation_best"
+  }
+}

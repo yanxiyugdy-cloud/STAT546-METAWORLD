@@ -1,0 +1,7 @@
+{
+  "algorithm": "cem",
+  "description": "Small integration check; not a performance experiment",
+  "env": {"id": "Meta-World/MT1", "name": "door-open-v3", "horizon": 200, "terminate_on_success": false},
+  "splits": {"train_seeds": [546], "validation_seeds": [1546], "test_seeds": [2546, 2547, 2548, 2549]},
+  "training": {"seed": 5461, "restarts": 1, "iterations": 2, "population": 4, "elites": 2, "episodes_per_candidate": 2, "monitor_episodes": 2, "monitor_split": "validation", "selection": "validation_best"}
+}

@@ -1,0 +1,37 @@
+{
+  "accounting_note": "Counters include committed iterations; interrupted partial iterations are replayed and their discarded work is not counted.",
+  "algorithm": "cem",
+  "budget": {
+    "candidate_steps": 1152000,
+    "monitoring_steps": 60000,
+    "shared_setup_steps": 0
+  },
+  "candidate_episode_budget": 5760,
+  "candidate_step_budget_max": 1152000,
+  "checkpoint_granularity": "complete_iteration",
+  "completed_iterations": 30,
+  "config_sha256": "b9f4459ed7ce5d4c465bc331fe74a0bb1a293691cf8526ed42baca5d5d1cad8d",
+  "counters": {
+    "candidate_episodes": 5760,
+    "candidate_steps": 1152000,
+    "training_monitor_episodes": 0,
+    "training_monitor_steps": 0,
+    "validation_episodes": 300,
+    "validation_steps": 60000
+  },
+  "elapsed_seconds": 610.4632850840026,
+  "monitoring_split": "validation",
+  "seed": 5462,
+  "selected": {
+    "global_iteration": 18,
+    "iteration": 8,
+    "mean_return": 1501.2788206473926,
+    "restart": 2,
+    "split": "validation",
+    "success_rate": 1.0
+  },
+  "selection": "validation_best",
+  "status": "complete",
+  "total_episodes": 6060,
+  "total_steps": 1212000
+}

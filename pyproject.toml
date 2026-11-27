@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stat546-robotics-project"
+version = "0.1.0"
+description = "Reproducible MetaWorld door-opening experiments extending STAT 546 HW3"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy==2.5.4", "gymnasium==1.4.0", "metaworld==3.1.1",
+  "mujoco==3.3.0", "pandas==3.1.1", "matplotlib==3.11.2"
+]
+
+[project.optional-dependencies]
+sac = ["stable-baselines3==2.9.2", "torch==2.8.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
