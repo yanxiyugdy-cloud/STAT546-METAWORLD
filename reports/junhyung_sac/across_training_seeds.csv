@@ -1,0 +1,3 @@
+policy,n_seeds,mean_of_seed_returns,sd_of_seed_returns,mean_of_seed_success_rates
+Direct,2,423.509857,99.576352,0.000000
+Residual,2,988.483544,27.056311,0.900000

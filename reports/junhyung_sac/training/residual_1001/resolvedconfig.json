@@ -1,0 +1,47 @@
+{
+  "env": {
+    "horizon": 200,
+    "id": "Meta-World/MT1",
+    "name": "door-open-v3",
+    "terminate_on_success": false
+  },
+  "splits": {
+    "test_seeds": [
+      2546,
+      2547,
+      2548,
+      2549
+    ],
+    "train_seeds": [
+      546
+    ],
+    "validation_seeds": [
+      1546
+    ]
+  },
+  "training": {
+    "batch_size": 256,
+    "buffer_size": 250000,
+    "device": "cpu",
+    "ent_coef": "auto",
+    "eval_episodes": 10,
+    "eval_freq": 20000,
+    "gamma": 0.99,
+    "gradient_steps": 1,
+    "learning_rate": 0.0003,
+    "learning_starts": 2000,
+    "mode": "residual",
+    "net_arch": [
+      256,
+      256
+    ],
+    "rho": 0.25,
+    "seed": 1001,
+    "target_entropy": "auto",
+    "target_update_interval": 1,
+    "tau": 0.005,
+    "torch_threads": 1,
+    "total_timesteps": 100000,
+    "train_freq": 1
+  }
+}
