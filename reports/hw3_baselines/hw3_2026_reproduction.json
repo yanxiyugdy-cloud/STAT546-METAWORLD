@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "episodes": 150,
+  "expected_episodes": 150,
+  "all_pairs_matched": true,
+  "rewards_exact": true,
+  "max_absolute_reward_error": 0.0,
+  "success_exact": true,
+  "first_success_exact": true,
+  "all_lengths_equal_cutoff": true,
+  "train_eval_disjoint": true,
+  "baseline": "artifacts/baselines/hw3",
+  "summary": {
+    "Random": {
+      "episodes": 50,
+      "reward_mean": 114.2728276197719,
+      "reward_sd": 26.710117913894504,
+      "successes": 0,
+      "success_rate": 0.0,
+      "median_first_success": null
+    },
+    "Linear CEM": {
+      "episodes": 50,
+      "reward_mean": 886.6109352216122,
+      "reward_sd": 274.52123894798166,
+      "successes": 40,
+      "success_rate": 0.8,
+      "median_first_success": 121.0
+    },
+    "Waypoint CEM": {
+      "episodes": 50,
+      "reward_mean": 1070.581287938742,
+      "reward_sd": 73.78873521644083,
+      "successes": 50,
+      "success_rate": 1.0,
+      "median_first_success": 124.0
+    }
+  }
+}

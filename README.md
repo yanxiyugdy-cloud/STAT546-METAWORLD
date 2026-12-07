@@ -1,6 +1,10 @@
 # Learning to Open a Door Faster in MetaWorld
 
-Our STAT 546 project builds on the HW3 waypoint controller for `door-open-v3`. On 50 validation tasks, the controller opened the door every time, with a median of 124 steps to first success. We will investigate whether a robot can open the door earlier while maintaining reliability across tasks and training seeds. We will compare two approaches under the same reward function and 200-step episode limit.
+Our STAT 546 project builds on the HW3 waypoint controller for `door-open-v3`. On 50 validation tasks, the controller opened the door every time, with a median of 124 steps to first success. We investigated whether the robot could open the door earlier while maintaining reliability across positions and training seeds. Both experiments used the original reward function and a 200-step episode limit.
+
+## Team presentation
+
+Download the [10-slide PowerPoint with embedded video](presentation/STAT546_MetaWorld.pptx). The [presentation folder](presentation/README.md) has the suggested speaking order, scripts for all three presenters, the closing remarks, and Yan’s illustrated English–Chinese guide.
 
 ## Team responsibilities
 
@@ -19,8 +23,8 @@ Yan and Junhyung will freeze their policies before evaluating them on the same 2
 | Team member | Start here |
 | --- | --- |
 | Junhyung | [SAC validation results and presentation](reports/junhyung_sac/results.md) · [Run direct and residual SAC](docs/junhyung-sac.md) |
-| Yasong | [Build the two opening slides](docs/yasong-opening-slides.md). Includes a ready-to-use robot image, the baseline numbers, captions, and a two-minute speaking outline. |
-| Yan | [CEM validation results and figures](reports/yan_cem/results.md) · [Experiment and reproduction instructions](reports/yan_cem/protocol.md) · [Presentation notes](reports/yan_cem/yan_talk.md) |
+| Yasong | [Two-minute opening script](presentation/Yasong_opening.md) · [Opening images and baseline materials](docs/yasong-opening-slides.md) |
+| Yan | [CEM validation results and figures](reports/yan_cem/results.md) · [中文版实验结果](reports/yan_cem/results.zh.md) · [Experiment and reproduction instructions](reports/yan_cem/protocol.md) · [Bilingual presentation notes](presentation/Yan_script_EN_ZH.md) |
 
 ## What the CEM experiments found
 
