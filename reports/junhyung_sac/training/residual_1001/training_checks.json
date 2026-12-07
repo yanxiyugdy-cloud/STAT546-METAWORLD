@@ -1,0 +1,9 @@
+{
+  "actor_parameters_changed": true,
+  "finite_parameters": true,
+  "sampled_training_task_count": 50,
+  "save_load_actions_identical": true,
+  "save_load_probe_count": 11,
+  "timeout_bootstrap": true,
+  "updates": 98000
+}

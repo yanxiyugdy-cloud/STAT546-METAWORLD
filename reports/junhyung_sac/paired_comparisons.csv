@@ -1,0 +1,7 @@
+seed,contrast,n_tasks,mean_return_difference,paired_se,candidate_opened_reference_failed,reference_opened_candidate_failed,both_opened,candidate_earlier_among_both,candidate_later_among_both,same_step_among_both,median_paired_first_success_step_difference,candidate_only_by_step_150,reference_only_by_step_150
+1001,Direct minus HW3,50,-727.869035,12.375121,0,50,0,0,0,0,,0,47
+1001,Residual minus HW3,50,-111.615935,20.348777,0,10,40,8,31,1,7.500000,1,15
+1001,Residual minus Direct,50,616.253100,18.092832,40,0,0,0,0,0,,33,0
+1002,Direct minus HW3,50,-587.046808,26.357071,0,50,0,0,0,0,,0,47
+1002,Residual minus HW3,50,-73.352533,12.350122,0,0,50,12,37,1,7.000000,3,0
+1002,Residual minus Direct,50,513.694275,16.813879,50,0,0,0,0,0,,50,0

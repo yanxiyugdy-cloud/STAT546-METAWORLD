@@ -1,0 +1,30 @@
+{
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "python": "3.12.13",
+  "cpu_logical_count": 10,
+  "physical_memory_bytes": 25769803776,
+  "cgroup_v2_memory_max": null,
+  "cgroup_v2_cpu_max": null,
+  "cgroup_v1_memory_limit": null,
+  "versions": {
+    "numpy": "2.5.4",
+    "gymnasium": "1.4.0",
+    "metaworld": "3.1.1",
+    "mujoco": "3.3.0",
+    "torch": "2.8.0",
+    "stable-baselines3": "2.9.2"
+  },
+  "torch": {
+    "cuda_available": false,
+    "cuda_build": null,
+    "mps_available": false
+  },
+  "simulator_benchmark": {
+    "episodes": 10,
+    "steps": 2000,
+    "seconds": 0.2725687500787899,
+    "steps_per_second": 7337.59831023135,
+    "rendering_during_benchmark": false,
+    "scope": "Random-policy simulator throughput; excludes neural network updates."
+  }
+}

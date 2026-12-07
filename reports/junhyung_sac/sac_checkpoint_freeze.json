@@ -1,0 +1,30 @@
+{
+  "created_utc": "2026-12-05T04:25:52.368488+00:00",
+  "scope": "Final-after-update checkpoints for both predetermined pilot pairs, recorded before full validation.",
+  "source_commit": "c9d140a70338298f7d5b36038570fcebfd7c6698",
+  "evaluation_config_sha256": "d0e6b169e20d65357c1697a22eccf0b316fe395d7ef30c2087b44dec9c954db4",
+  "task_protocol_sha256": "ea816adc5c30080a65f764289e888a2520351725b12020d929f9750f117111b5",
+  "baseline_manifest_sha256": "b9a4a5b10d913aa75778cbee59e9135e12d2cc19c07b8ddf0262271053135a11",
+  "checkpoints": {
+    "direct_1001": {
+      "directory": "runs/sac_direct_1001/checkpoints/final",
+      "manifest_sha256": "e915dcc92e926544b7f9263f96bfa0993f5ce55c3aef28fbda37891332439398",
+      "model_sha256": "1a67ebed639963a573441470dbe3c5d4d23259b04e6b406ae8cc337536d5baa4"
+    },
+    "residual_1001": {
+      "directory": "runs/sac_residual_1001/checkpoints/final",
+      "manifest_sha256": "bed5d0ac20d1f6600f4a6873a2cb841331065037b1d1526ba4f0c9cde8f49060",
+      "model_sha256": "0e934dc08a6979b31edc8831cc40cb3f612512dfafff12b74c859bf1139af806"
+    },
+    "direct_1002": {
+      "directory": "runs/sac_direct_1002/checkpoints/final",
+      "manifest_sha256": "31b25e356d9236ba16a18f9d475deb584106a1cabc477043ba24f94a783c4a27",
+      "model_sha256": "b898cc4352ac74302132199d8270188551c6ca556c9e7d52c298ad135b97d2a1"
+    },
+    "residual_1002": {
+      "directory": "runs/sac_residual_1002/checkpoints/final",
+      "manifest_sha256": "b7d27defa52899cb6dd9a8cc2394bb15c92c7b5e3b076fd4aa9c5c0398f1881b",
+      "model_sha256": "8dcae6543346d1ef9c8d407e8659a83873f5b4c95071e5ce39f060d6372007e2"
+    }
+  }
+}
