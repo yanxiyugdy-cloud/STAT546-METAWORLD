@@ -4,7 +4,7 @@ Our STAT 546 project builds on the HW3 waypoint controller for `door-open-v3`. O
 
 ## Team presentation
 
-Download the [10-slide PowerPoint with embedded video](presentation/STAT546_MetaWorld.pptx). The [presentation folder](presentation/README.md) has the suggested speaking order, scripts for all three presenters, the closing remarks, and Yan’s illustrated English–Chinese guide.
+Download the [9-slide PowerPoint with embedded video](presentation/STAT546_MetaWorld.pptx). The [presentation folder](presentation/README.md) has the suggested speaking order, scripts for all three presenters, the closing remarks, and Yan’s illustrated English–Chinese guide.
 
 ## Team responsibilities
 
